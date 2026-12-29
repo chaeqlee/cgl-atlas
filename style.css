@@ -7,3 +7,32 @@ input,select,button{font:inherit;padding:10px;border-radius:8px;border:1px solid
 input,select{width:100%;display:block;margin-top:6px}button{background:#b61567;color:white;border:0;cursor:pointer;font-weight:600}button:hover{background:#861b87}
 button:disabled{background:#eee;color:#646164;cursor:default}:focus-visible{outline:3px solid #662782;outline-offset:3px}
 div{overflow:auto}table{border-collapse:collapse;width:100%;font-size:14px}th,td{text-align:left;padding:10px;border-bottom:1px solid #eee}th{background:#fff0f6}td button{color:#981150;background:#fff0f6}td button:hover{color:white}nav{align-items:center}p,label,nav{font-size:14px}
+
+footer {
+  background: white;
+  border-top: 3px solid #c21870;
+  border-image: linear-gradient(90deg, #861b87, #f72585, #ff8738) 1;
+}
+.profile {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  max-width: 1160px;
+  width: 92%;
+  margin: auto;
+  padding: 32px 0;
+  font-style: normal;
+  overflow-wrap: anywhere;
+}
+.profile > div { overflow: visible; min-width: 0; }
+.profile small { display: block; text-transform: uppercase; letter-spacing: .1em; margin-bottom: 8px; }
+.profile p { margin: 6px 0 0; }
+.author strong { font-size: 24px; }
+.author span { color: #625b63; white-space: nowrap; }
+.contact > a { display: block; width: fit-content; }
+.contact a { text-underline-offset: 3px; line-height: 1.85; }
+.contact a:hover { color: #681569; }
+@media (max-width: 720px) {
+  .profile { grid-template-columns: 1fr; }
+  .contact { border-top: 1px solid #eadfe4; padding-top: 20px; }
+}

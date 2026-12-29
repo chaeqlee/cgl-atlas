@@ -20,13 +20,14 @@ footer {
   max-width: 1160px;
   width: 92%;
   margin: auto;
-  padding: 32px 0;
+  padding: 32px calc(1px + clamp(16px, 3vw, 32px));
   font-style: normal;
   overflow-wrap: anywhere;
 }
 .profile > div { overflow: visible; min-width: 0; }
 .profile small { display: block; text-transform: uppercase; letter-spacing: .1em; margin-bottom: 8px; }
 .profile p { margin: 6px 0 0; }
+.profile .author + p { font-size: 12px; }
 .author strong { font-size: 24px; }
 .author span { color: #625b63; white-space: nowrap; }
 .contact > a { display: block; width: fit-content; }

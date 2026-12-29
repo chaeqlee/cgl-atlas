@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CGL · Cell Surface Atlas</title><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head>
+<body><header><img src="logo.png" alt="" width="64" height="64"><strong>CGL · Cell Surface Atlas</strong></header>
+<main><small>HUMAN RNA EXPRESSION</small><h1>Explore surface targets</h1>
+<p>Source: <a href="https://www.proteinatlas.org/">Human Protein Atlas</a> · <a href="https://www.proteinatlas.org/about/licence">Licence and citations</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Cluster comparisons and summary metrics by CGL.</p>
+<p id="status" role="status"></p>
+<section><h2>01 · Find a cell cluster</h2>
+<form id="cells"><label>Cell type or cluster<input name="q" maxlength="80" placeholder="Search cell types"></label><label>Tissue<select id="tissue" name="tissue"><option value="">All tissues</option></select></label><button>Search cells</button></form>
+<div id="cellRows"></div></section>
+<section id="candidate" hidden><h2>02 · Surface-gene candidates</h2><strong id="target"></strong>
+<form id="genes"><label>Gene or Ensembl ID<input name="q" maxlength="80"></label>
+<label>Evidence<select name="scope"><option value="plasma">Plasma membrane</option><option value="all">All measured genes</option></select></label>
+<label>Highest first<select name="sort"><option value="desc">Target nCPM</option><option value="delta">Δ</option></select></label><button>Search genes</button></form>
+<p>Off-target median includes positive nCPM in other clusters. Δ = (target − median) / target. A dash indicates an undefined value. RNA and localization evidence do not establish surface accessibility, uptake or safety.</p>
+<div id="geneRows"></div></section>
+<section id="comparison" hidden><h2>03 · Across atlas clusters</h2><strong id="selected"></strong><div id="compareRows"></div></section>
+</main></body></html>
